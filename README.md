@@ -42,3 +42,6 @@ The runtime uses unprivileged Nginx. Only `index.html` and `nginx.conf` enter th
 Rendered in Chromium at 1440×900, 768×1024, 390×844 and 320×780. Logo loads; contact links are correct; no horizontal overflow at any tested size. Desktop fits one screen; mobile scrolls naturally. Desktop/mobile screenshots inspected. CSP style hash generated from the exact embedded stylesheet; regenerate it after CSS edits.
 
 Docker engine was unavailable locally, so image build, Nginx configuration execution, HTTP headers, and Coolify/proxy behavior remain to be verified. No VPS, DNS, WordPress, domain, HTTPS or other application settings were changed. Deployment is pending the requested preview review and access to the intended Coolify instance.
+
+## Animation update
+CSS entrance transitions, orbiting energy illustration, status pulse and animated brand accents. A keyboard-accessible Pause animations checkbox pauses all effects; prefers-reduced-motion disables animations and transitions. Both behaviors verified in Chromium. No external imagery or video added; the official logo remains unchanged. Updated responsive previews retained.
