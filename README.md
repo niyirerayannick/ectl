@@ -45,3 +45,6 @@ Docker engine was unavailable locally, so image build, Nginx configuration execu
 
 ## Animation update
 CSS entrance transitions, orbiting energy illustration, status pulse and animated brand accents. A keyboard-accessible Pause animations checkbox pauses all effects; prefers-reduced-motion disables animations and transitions. Both behaviors verified in Chromium. No external imagery or video added; the official logo remains unchanged. Updated responsive previews retained.
+
+## Official project photographs
+Two photographs are embedded as optimized WebP data in index.html, extracted from the official Energicotel 2022 company profile (pages 2 and 3): a hydroelectric facility and the Rusumo Falls project. They load without external requests. Original profile retained as company-profile.pdf. Responsive photo layout verified at desktop, tablet and mobile sizes.
