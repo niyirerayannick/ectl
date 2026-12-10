@@ -48,3 +48,6 @@ CSS entrance transitions, orbiting energy illustration, status pulse and animate
 
 ## Official project photographs
 Two photographs are embedded as optimized WebP data in index.html, extracted from the official Energicotel 2022 company profile (pages 2 and 3): a hydroelectric facility and the Rusumo Falls project. They load without external requests. Original profile retained as company-profile.pdf. Responsive photo layout verified at desktop, tablet and mobile sizes.
+
+## Photo sliders
+The two original photo frames now cycle through four official company-profile photos: hydroelectric facility, Rusumo Falls construction, gas infrastructure and the corporate bond event. CSS crossfades advance every six seconds. Radio controls select a photo pair or Auto; the footer pause control and reduced-motion preference work with the slideshow. All eight embedded image elements, manual selection, pause and reduced-motion behavior verified in Chromium.
